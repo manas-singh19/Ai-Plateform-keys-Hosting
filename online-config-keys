@@ -1,0 +1,12 @@
+{
+  "DAILY_REQUEST_LIMIT": 50,
+  "MAX_TOKENS_PER_REQUEST": 1500,
+  "ENABLED": true,
+  "MESSAGE": "",
+  "VERSION": "1.0.0",
+  "FEATURES": {
+    "SPEECH_ENABLED": true,
+    "SCREEN_ANALYSIS_ENABLED": true,
+    "KNOWLEDGE_UPLOAD_ENABLED": true
+  }
+}
